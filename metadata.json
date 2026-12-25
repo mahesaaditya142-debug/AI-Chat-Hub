@@ -1,0 +1,6 @@
+{
+  "name": "AI Chat Hub",
+  "description": "The Ultimate AI Arena — chat, compare, and battle with frontier AI models in one full-stack command center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
